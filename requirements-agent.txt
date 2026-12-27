@@ -1,0 +1,11 @@
+# Already present in the PyCharm pytorch environment for this task:
+#   torch==2.7.1+cu118 (CUDA), transformers==4.57.6, accelerate==1.10.1,
+#   tokenizers==0.22.2, requests, psutil, llama-cpp-python==0.3.4 (CUDA offload)
+# Installed while integrating (was missing):
+packaging>=24
+
+# If rebuilding an environment, install a CUDA-enabled llama-cpp-python wheel
+# matching your Python/CUDA rather than assuming the PyPI default wheel is CUDA.
+transformers>=4.54
+accelerate>=1.0
+llama-cpp-python>=0.3.4
